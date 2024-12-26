@@ -22,6 +22,7 @@ A curated list of coding assistants and related resources.
  - [Cosy (Alibaba Cloud AI Coding Assistant)](https://github.com/alibaba-cloud-toolkit/cosy)
  - [Cursor](https://www.cursor.so/)
  - [FauxPilot](https://github.com/fauxpilot/fauxpilot) (self-hosted)
+ - [Fynix](https://fynix.ai)
  - [Ghostwriter by Replit](https://replit.com/site/ghostwriter)
  - [MutableAI](https://mutable.ai/)
  - [Refact](https://refact.ai/)
