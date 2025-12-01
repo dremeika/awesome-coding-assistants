@@ -74,3 +74,5 @@ A curated list of coding assistants and related resources.
  - 2022-05-13 [Productivity Assessment of Neural Code Completion](https://arxiv.org/abs/2205.06537)
  - 2022-03-25 [CodeGen: An Open Large Language Model for Code with Multi-Turn Program Synthesis](https://arxiv.org/abs/2203.13474)
  - 2021-07-07 [Evaluating Large Language Models Trained on Code](https://arxiv.org/abs/2107.03374)
+
+- [AgentsKB](https://agentskb.com) - Expert knowledge layer for AI assistants. Your AI searches, we research. That's the difference.
