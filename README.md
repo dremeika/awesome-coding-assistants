@@ -23,6 +23,7 @@ A curated list of coding assistants and related resources.
  - [Cursor](https://www.cursor.so/)
  - [FauxPilot](https://github.com/fauxpilot/fauxpilot) (self-hosted)
  - [Ghostwriter by Replit](https://replit.com/site/ghostwriter)
+ - [Mantra](https://mantra.gonewx.com) - Time-travel debugger for AI coding sessions (Claude Code, Cursor, Windsurf, Copilot)
  - [MutableAI](https://mutable.ai/)
  - [Refact](https://refact.ai/)
  - [Safurai](https://www.safurai.com/)
