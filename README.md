@@ -52,6 +52,10 @@ A curated list of coding assistants and related resources.
  - [StarCoder](https://huggingface.co/bigcode/starcoder)
  - [WizardCoder](https://github.com/nlpxucan/WizardLM/tree/main/WizardCoder)
 
+### Cost & Usage Analytics
+
+ - [BurnRate](https://getburnrate.io) - AI coding cost analytics CLI that tracks usage and spend across Claude Code, Cursor, Copilot, Windsurf, Aider, Cline, and Codex.
+
 ### Articles & Podcasts
  
  - 2023-08-25 [Llama 2 learns to code](https://huggingface.co/blog/codellama)
