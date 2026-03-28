@@ -42,6 +42,7 @@ A curated list of coding assistants and related resources.
  - [Refact](https://refact.ai/)
  - [Studio Bot for Android Studio](https://developer.android.com/studio/preview/studio-bot) (preview)
  - [Warp](https://www.warp.dev/) (CLI)
+ - [claude-dash](https://github.com/krabat-l/claude-dash) - Real-time statusline for Claude Code showing context, cost, quota, cache, tools, and git status
 
 ### LLMs for Code
 
