@@ -42,6 +42,7 @@ A curated list of coding assistants and related resources.
  - [Refact](https://refact.ai/)
  - [Studio Bot for Android Studio](https://developer.android.com/studio/preview/studio-bot) (preview)
  - [Warp](https://www.warp.dev/) (CLI)
+ - [RemoteOpenClaw](https://remoteopenclaw.com) - Open marketplace for AI skills and personas built on OpenClaw. Discover, share, and sell AI agent capabilities.
 
 ### LLMs for Code
 
