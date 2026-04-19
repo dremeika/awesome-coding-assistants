@@ -74,3 +74,6 @@ A curated list of coding assistants and related resources.
  - 2022-05-13 [Productivity Assessment of Neural Code Completion](https://arxiv.org/abs/2205.06537)
  - 2022-03-25 [CodeGen: An Open Large Language Model for Code with Multi-Turn Program Synthesis](https://arxiv.org/abs/2203.13474)
  - 2021-07-07 [Evaluating Large Language Models Trained on Code](https://arxiv.org/abs/2107.03374)
+
+- [Agent Shadow Brain](https://github.com/theihtisham/agent-shadow-brain) - Self-evolving AI coding intelligence with infinite memory (TurboQuant), genetic algorithm self-evolution, predictive bug detection, PageRank knowledge graphs, swarm intelligence, and adversational defense. TypeScript/Node.js. MIT.
+- [Omni Skills Forge](https://github.com/theihtisham/omni-skills-forge) - 50,000+ curated AI agent skills for Claude Code, Cursor, Copilot, Windsurf, Cline. Visual dashboard, one-click install, skill doctor, auto-update. TypeScript/Node.js. MIT.
