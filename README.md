@@ -37,6 +37,7 @@ A curated list of coding assistants and related resources.
  - [Codeium Chat](https://codeium.com/chat)
  - [Copilot X by GitHub](https://github.com/features/preview/copilot-x) (preview)
  - [Ellipsis](https://www.ellipsis.dev/) (PR Assistant)
+ - [Everything OpenAI Codex](https://github.com/mturac/everything-openai-codex) (Codex workflow collection)
  - [Mentat](https://www.mentat.codes/) (CLI)
  - [Phind](https://www.phind.com/)
  - [Refact](https://refact.ai/)
