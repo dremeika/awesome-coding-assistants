@@ -34,6 +34,7 @@ A curated list of coding assistants and related resources.
 ### Assistant Chatbots
 
  - [Aider](https://github.com/paul-gauthier/aider)
+ - [agenttrace](https://github.com/luoyuctl/agenttrace) (CLI/TUI)
  - [Codeium Chat](https://codeium.com/chat)
  - [Copilot X by GitHub](https://github.com/features/preview/copilot-x) (preview)
  - [Ellipsis](https://www.ellipsis.dev/) (PR Assistant)
