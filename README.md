@@ -33,6 +33,8 @@ A curated list of coding assistants and related resources.
 
 ### Assistant Chatbots
 
+- [Loopy](https://github.com/arjunkshah/loopy) - Kanban-based agent operating system orchestrating dozens of coding-agent CLIs. Local-first, open-source.
+
  - [Aider](https://github.com/paul-gauthier/aider)
  - [Codeium Chat](https://codeium.com/chat)
  - [Copilot X by GitHub](https://github.com/features/preview/copilot-x) (preview)
