@@ -51,6 +51,7 @@ A curated list of coding assistants and related resources.
  - [ReplitLM](https://github.com/replit/replitLM)
  - [StarCoder](https://huggingface.co/bigcode/starcoder)
  - [WizardCoder](https://github.com/nlpxucan/WizardLM/tree/main/WizardCoder)
+- [SuperCompress](https://supercompress.vercel.app) - Learned prompt compression that reduces LLM token costs by ~65% using a ~5K-param CPU policy (~60ms latency). Open-source (MIT).
 
 ### Articles & Podcasts
  
