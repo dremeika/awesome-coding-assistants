@@ -52,6 +52,10 @@ A curated list of coding assistants and related resources.
  - [StarCoder](https://huggingface.co/bigcode/starcoder)
  - [WizardCoder](https://github.com/nlpxucan/WizardLM/tree/main/WizardCoder)
 
+### Books
+
+ - [Vibe Coding with Confidence](https://zalt.me/guides/vibe-coding)
+
 ### Articles & Podcasts
  
  - 2023-08-25 [Llama 2 learns to code](https://huggingface.co/blog/codellama)
