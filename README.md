@@ -3,6 +3,8 @@
 A curated list of coding assistants and related resources.
 
 ### IDEs & Extensions
+- **[Coworker](https://github.com/leonjackman/coworker)** – Local-first AI coding assistant desktop app. Multi-provider (OpenAI, Ollama), MCP integration, skills marketplace. MIT licensed.
+
 
  - [AskCodi](https://www.askcodi.com/)
  - [Bito](https://bito.ai/)
